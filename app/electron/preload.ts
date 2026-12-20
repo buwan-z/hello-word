@@ -50,6 +50,8 @@ contextBridge.exposeInMainWorld("wordIsekai", {
   purchasePastureItem: (itemKey: string) =>
     ipcRenderer.invoke("purchasePastureItem", itemKey),
   getPastureInventory: () => ipcRenderer.invoke("getPastureInventory"),
+  getPastureBlessing: (context: unknown) =>
+    ipcRenderer.invoke("getPastureBlessing", context),
 
   // 竞技场
   getArenaRating: () => ipcRenderer.invoke("getArenaRating"),

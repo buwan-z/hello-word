@@ -7,6 +7,7 @@
 - 词典查询、生词本与导入导出
 - 间隔重复复习、学习统计与每周报告
 - 宠物、牧场、竞技场等学习激励玩法
+- 星辉牧场原创像素主题：小词灵逐帧动画、五种动物伙伴、完整商店插画、星辉祝福与响应式牧场布局
 - AI 实时语音对话：内置自由聊天、咖啡店点单、旅行入住、英文面试、用生词聊天等场景
 - 支持 Gemini Live、DeepSeek、OpenAI 兼容实时语音，以及可选的本地 MiniCPM-o / LocalAI 服务
 - 挂断后生成中文口语点评
@@ -70,6 +71,10 @@ npm run electron:dev
 - **MiniCPM-o / buwan-3090**：可选的本地服务方案，通过 SSH 别名 `buwan-3090` 连接私有的 3090 服务，需要自行准备服务器环境与 SSH 配置；仓库不包含任何服务器密钥。
 
 API Key 只保存在用户本机（`%APPDATA%\word-isekai\voice-settings.json`），由 Electron `safeStorage` 加密，不会写入源码或版本库。
+
+## 星辉牧场
+
+牧场页使用原创像素主题，素材位于 `app/public/starlight/`。点击小词灵会播放动作与星辉祝福；祝福优先复用设置中已配置的 OpenAI-compatible LLM，由主进程读取本机配置发起请求，失败或未配置时自动使用本地祝福兜底，不会将 API Key 写入源码、日志或渲染进程返回值。详见 [docs/starlight-pasture/README.md](docs/starlight-pasture/README.md)。
 
 ## 词典数据
 

@@ -154,6 +154,13 @@ declare global {
       getPastureShopItems: () => Promise<any[]>;
       purchasePastureItem: (itemKey: string) => Promise<any>;
       getPastureInventory: () => Promise<any[]>;
+      getPastureBlessing: (context: {
+        name?: string;
+        level?: number;
+        mood?: number;
+        intimacy?: number;
+        recent?: string[];
+      }) => Promise<{ success: boolean; blessings?: string[]; model?: string; reason?: string }>;
       getArenaRating: () => Promise<ArenaRating | null>;
       updateArenaRating: (newRating: number, won: boolean) => Promise<any>;
       arenaBotAnswer: (

@@ -3,6 +3,7 @@ import path from 'path';
 import { initDatabase, getDb } from './db';
 import { registerIpcHandlers } from './ipc';
 import { registerVoiceHandlers } from './voice';
+import { registerPastureBlessingHandler } from './pastureBlessing';
 
 let mainWindow: BrowserWindow | null = null;
 
@@ -18,6 +19,7 @@ function createWindow() {
       nodeIntegration: false,
     },
     title: '单词异世界',
+    icon: path.join(__dirname, '../dist/starlight/app-icon.ico'),
     backgroundColor: '#1a1a2e',
   });
 
@@ -41,6 +43,7 @@ app.whenReady().then(() => {
   // 注册 IPC 处理器
   registerIpcHandlers();
   registerVoiceHandlers();
+  registerPastureBlessingHandler();
 
   // 创建窗口
   createWindow();
