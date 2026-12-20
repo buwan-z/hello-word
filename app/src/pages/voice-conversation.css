@@ -1,0 +1,28 @@
+.voice-page { max-width: 980px; margin: 0 auto; }
+.voice-heading, .voice-call-header, .voice-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.voice-heading, .voice-call-header { justify-content: space-between; }
+.voice-heading .page-title { margin: 0; }
+.voice-intro { margin: 8px 0 22px; color: var(--text-secondary); }
+.voice-page h2 { font-size: 17px; }
+.voice-page button:disabled { cursor: default; opacity: .6; transform: none; }
+.voice-scenarios { display: grid; grid-template-columns: repeat(auto-fit, minmax(116px, 1fr)); gap: 10px; margin-bottom: 18px; }
+.voice-scenario {
+  display: grid; gap: 5px; padding: 14px; text-align: left; cursor: pointer;
+  border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg-secondary); color: var(--text-primary);
+}
+.voice-scenario[aria-pressed='true'] { border-color: var(--accent); background: var(--bg-card); }
+.voice-scenario svg { color: var(--accent); margin-bottom: 3px; }
+.voice-scenario span, .voice-status, .voice-settings > p { color: var(--text-secondary); font-size: 13px; }
+.voice-api-section { border: 1px solid var(--border); border-radius: 8px; padding: 10px 14px; margin: 14px 0; min-width: 0; }
+.voice-api-section legend { padding: 0 5px; font-size: 14px; font-weight: 700; }
+.voice-api-section p { color: var(--text-secondary); font-size: 13px; }
+.voice-provider { display: grid; gap: 4px; max-width: 320px; font-size: 13px; margin: 10px 0; }
+.voice-settings-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 12px 0; }
+.voice-settings-fields label { display: grid; gap: 4px; font-size: 13px; }
+.voice-transcript { display: grid; align-content: start; gap: 9px; min-height: 130px; max-height: 310px; overflow: auto; padding-top: 12px; margin-top: 12px; border-top: 1px solid var(--border); }
+.voice-turn { padding: 9px 12px; border-radius: 8px; background: var(--bg-secondary); overflow-wrap: anywhere; }
+.voice-turn span { display: inline-block; min-width: 24px; margin-right: 7px; font-weight: 700; color: var(--success); }
+.voice-turn[data-role='user'] span { color: var(--accent); }
+.voice-error { margin: 8px 0; color: var(--danger); }
+.voice-review-text { margin-top: 8px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.voice-review .btn { margin-top: 9px; }

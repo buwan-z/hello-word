@@ -1,0 +1,162 @@
+[
+  {
+    "word": "ubiquitous",
+    "phonetic": "/juːˈbɪkwɪtəs/",
+    "definitions": [{"pos": "adj.", "meaning": "无所不在的；普遍存在的"}],
+    "examples": ["Smartphones have become ubiquitous in modern society."],
+    "tags": ["academic", "GRE"],
+    "frequency": 3
+  },
+  {
+    "word": "eloquent",
+    "phonetic": "/ˈeləkwənt/",
+    "definitions": [{"pos": "adj.", "meaning": "雄辩的；有口才的；意味深长的"}],
+    "examples": ["She gave an eloquent speech about the importance of education."],
+    "tags": ["academic", "GRE"],
+    "frequency": 3
+  },
+  {
+    "word": "ephemeral",
+    "phonetic": "/ɪˈfemərəl/",
+    "definitions": [{"pos": "adj.", "meaning": "短暂的；瞬息的"}],
+    "examples": ["Fame in the modern world is often ephemeral."],
+    "tags": ["academic", "GRE"],
+    "frequency": 3
+  },
+  {
+    "word": "pragmatic",
+    "phonetic": "/præɡˈmætɪk/",
+    "definitions": [{"pos": "adj.", "meaning": "务实的；实用主义的"}],
+    "examples": ["We need a pragmatic approach to solve this problem."],
+    "tags": ["academic", "CET6"],
+    "frequency": 3
+  },
+  {
+    "word": "paradigm",
+    "phonetic": "/ˈpærədaɪm/",
+    "definitions": [{"pos": "n.", "meaning": "范式；典范；模式"}],
+    "examples": ["The discovery led to a paradigm shift in physics."],
+    "tags": ["academic", "GRE"],
+    "frequency": 3
+  },
+  {
+    "word": "meticulous",
+    "phonetic": "/məˈtɪkjələs/",
+    "definitions": [{"pos": "adj.", "meaning": "一丝不苟的；极其细心的"}],
+    "examples": ["She is meticulous in her research methodology."],
+    "tags": ["academic", "GRE"],
+    "frequency": 3
+  },
+  {
+    "word": "proliferate",
+    "phonetic": "/prəˈlɪfəreɪt/",
+    "definitions": [{"pos": "v.", "meaning": "激增；扩散；大量繁殖"}],
+    "examples": ["Social media platforms have proliferated in recent years."],
+    "tags": ["academic", "CET6"],
+    "frequency": 3
+  },
+  {
+    "word": "ambiguity",
+    "phonetic": "/ˌæmbɪˈɡjuːəti/",
+    "definitions": [{"pos": "n.", "meaning": "模糊；歧义；不明确"}],
+    "examples": ["The ambiguity of the statement caused confusion among voters."],
+    "tags": ["academic", "CET6"],
+    "frequency": 3
+  },
+  {
+    "word": "resilient",
+    "phonetic": "/rɪˈzɪliənt/",
+    "definitions": [{"pos": "adj.", "meaning": "有弹性的；能迅速恢复的"}],
+    "examples": ["Children are remarkably resilient in the face of adversity."],
+    "tags": ["academic", "CET6"],
+    "frequency": 3
+  },
+  {
+    "word": "intricate",
+    "phonetic": "/ˈɪntrɪkət/",
+    "definitions": [{"pos": "adj.", "meaning": "错综复杂的；精细的"}],
+    "examples": ["The intricate details of the painting are mesmerizing."],
+    "tags": ["academic", "GRE"],
+    "frequency": 3
+  },
+  {
+    "word": "hypothesis",
+    "phonetic": "/haɪˈpɒθəsɪs/",
+    "definitions": [{"pos": "n.", "meaning": "假设；假说"}],
+    "examples": ["The scientist tested her hypothesis through experiments."],
+    "tags": ["academic", "CET6"],
+    "frequency": 4
+  },
+  {
+    "word": "comprehensive",
+    "phonetic": "/ˌkɒmprɪˈhensɪv/",
+    "definitions": [{"pos": "adj.", "meaning": "全面的；综合的"}],
+    "examples": ["The report provides a comprehensive analysis of the data."],
+    "tags": ["academic", "CET4"],
+    "frequency": 4
+  },
+  {
+    "word": "deteriorate",
+    "phonetic": "/dɪˈtɪəriəreɪt/",
+    "definitions": [{"pos": "v.", "meaning": "恶化；变质；退化"}],
+    "examples": ["His health began to deteriorate after the surgery."],
+    "tags": ["academic", "CET6"],
+    "frequency": 3
+  },
+  {
+    "word": "implicit",
+    "phonetic": "/ɪmˈplɪsɪt/",
+    "definitions": [{"pos": "adj.", "meaning": "含蓄的；隐含的；无疑问的"}],
+    "examples": ["There was an implicit understanding between them."],
+    "tags": ["academic", "CET6"],
+    "frequency": 3
+  },
+  {
+    "word": "scrutiny",
+    "phonetic": "/ˈskruːtəni/",
+    "definitions": [{"pos": "n.", "meaning": "仔细审查；详细检查"}],
+    "examples": ["The proposal came under close scrutiny from the committee."],
+    "tags": ["academic", "GRE"],
+    "frequency": 3
+  },
+  {
+    "word": "coherent",
+    "phonetic": "/kəʊˈhɪərənt/",
+    "definitions": [{"pos": "adj.", "meaning": "连贯的；一致的"}],
+    "examples": ["She presented a coherent argument for her thesis."],
+    "tags": ["academic", "CET6"],
+    "frequency": 3
+  },
+  {
+    "word": "vulnerable",
+    "phonetic": "/ˈvʌlnərəbl/",
+    "definitions": [{"pos": "adj.", "meaning": "脆弱的；易受伤的"}],
+    "examples": ["The elderly are particularly vulnerable to this disease."],
+    "tags": ["academic", "CET4"],
+    "frequency": 4
+  },
+  {
+    "word": "substantial",
+    "phonetic": "/səbˈstænʃəl/",
+    "definitions": [{"pos": "adj.", "meaning": "大量的；实质的；重要的"}],
+    "examples": ["There has been a substantial increase in research funding."],
+    "tags": ["academic", "CET4"],
+    "frequency": 4
+  },
+  {
+    "word": "preliminary",
+    "phonetic": "/prɪˈlɪmɪnəri/",
+    "definitions": [{"pos": "adj.", "meaning": "初步的；预备的"}],
+    "examples": ["Preliminary results suggest the treatment is effective."],
+    "tags": ["academic", "CET6"],
+    "frequency": 3
+  },
+  {
+    "word": "sophisticated",
+    "phonetic": "/səˈfɪstɪkeɪtɪd/",
+    "definitions": [{"pos": "adj.", "meaning": "精密的；复杂的；老练的"}],
+    "examples": ["The algorithm uses sophisticated techniques for pattern recognition."],
+    "tags": ["academic", "CET6"],
+    "frequency": 4
+  }
+]
